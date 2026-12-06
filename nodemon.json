@@ -1,0 +1,6 @@
+{
+  "watch": ["src", ".env"],
+  "ext": "ts,json",
+  "ignore": ["src/generated", "dist"],
+  "exec": "tsc && tsx dist/index.js"
+}
